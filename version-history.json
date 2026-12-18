@@ -1,6 +1,59 @@
 {
   "versions": [
     {
+      "version": "3.35.11",
+      "date": "2026-12-18",
+      "platforms": {
+        "win32-x64-user": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/win32/x64/user-setup/GrokBuildUserSetup-x64-3.35.11.exe",
+        "win32-arm64-user": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/win32/arm64/user-setup/GrokBuildUserSetup-arm64-3.35.11.exe",
+        "win32-x64-system": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/win32/x64/system-setup/GrokBuildSetup-x64-3.35.11.exe",
+        "win32-arm64-system": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/win32/arm64/system-setup/GrokBuildSetup-arm64-3.35.11.exe",
+        "darwin-universal": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/darwin/universal/GrokBuild-darwin-universal.dmg",
+        "darwin-x64": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/darwin/x64/GrokBuild-darwin-x64.dmg",
+        "darwin-arm64": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+        "linux-x64": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/Cursor-3.35.11-x86_64.AppImage",
+        "linux-arm64": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/arm64/Cursor-3.35.11-aarch64.AppImage"
+      },
+      "platformDetails": {
+        "win32-x64-user": {
+          "sizeBytes": 179972144,
+          "sha256": "0ddcae271d2080a0f57a4764bdbbdfd2862078389bd015592ce48519e2861daf"
+        },
+        "win32-arm64-user": {
+          "sizeBytes": 170651352,
+          "sha256": "28540b114787e6fed8a97c4be6f6ac37c2313fec86ed88b54cbd1f0a74f7f2bd"
+        },
+        "win32-x64-system": {
+          "sizeBytes": 179970304,
+          "sha256": "9202611efab993d6cc30a46c3f4446e5edae88b3c289c43754230a271562ed25"
+        },
+        "win32-arm64-system": {
+          "sizeBytes": 170650704,
+          "sha256": "417eeb588172020170a16ec807b2c0be96556b391f57963719a4898e0776f1db"
+        },
+        "darwin-universal": {
+          "sizeBytes": 316584710,
+          "sha256": "934234614961253d9e68be9735f12d9268b859a8e8d6b859919729a27e8180c3"
+        },
+        "darwin-x64": {
+          "sizeBytes": 212122086,
+          "sha256": "4ae8d854bcafd71067514134995dfebb98f6a4f1bae3501c56fd38cdcf86e837"
+        },
+        "darwin-arm64": {
+          "sizeBytes": 190316351,
+          "sha256": "ccada4a94f50fa0f9b5e223ab04303ab8c928d89bfe6292ed9e4c1e6f8171ead"
+        },
+        "linux-x64": {
+          "sizeBytes": 264649208,
+          "sha256": "cca9e7d81210bb2c77ceeedabbdb7c0d625e3dc9de33fb53e9ba9985a72007eb"
+        },
+        "linux-arm64": {
+          "sizeBytes": 242178568,
+          "sha256": "8eab981c9df7c02f16ce10d6a33caf16bb098f0233961e07c796e1743e92d1f8"
+        }
+      }
+    },
+    {
       "version": "3.35.4",
       "date": "2026-12-16",
       "platforms": {
