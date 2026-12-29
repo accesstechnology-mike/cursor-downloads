@@ -18,22 +18,22 @@ A simple, automatically updated site providing the latest download links for the
 - **Automation‑friendly**: Machine‑readable `version-history.json` and predictable link structure make it easy to integrate with tooling.
 
 <h2 align="center" style="font-size:2rem; margin-top:2.5em; margin-bottom:0.5em;">
-  <strong>Latest Version:</strong> v3.36.17 <span style="font-size:1.2rem; font-weight:normal;">(Released: 2026-12-28)</span>
+  <strong>Latest Version:</strong> v3.36.19 <span style="font-size:1.2rem; font-weight:normal;">(Released: 2026-12-29)</span>
 </h2>
 
 # Downloads (latest)
 
 | Platform               | Link                                                                                                                                                  | Size     | SHA256                                                             |
 | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------------------------------------------------------------------ |
-| Windows x64 (User)     | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/win32/x64/user-setup/CursorUserSetup-x64-3.36.17.exe)     | 174.2 MB | `44fa4aca191d75132460615df81c6e34049f8f1d81b1e2b69718176fd5cbde3b` |
-| Windows x64 (System)   | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/win32/x64/system-setup/CursorSetup-x64-3.36.17.exe)       | 174.2 MB | `8f8f812caf2a6d3098f7d250420c52ca5b35e5e76944d0cf6da922c82e3cb87e` |
-| Windows ARM64 (User)   | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/win32/arm64/user-setup/CursorUserSetup-arm64-3.36.17.exe) | 165.3 MB | `898b19f596908c229c54f29d9ad9da543c962c809d9cb377451a774f86e09b84` |
-| Windows ARM64 (System) | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/win32/arm64/system-setup/CursorSetup-arm64-3.36.17.exe)   | 165.3 MB | `b2cf2d8e98a860783a8baba4a955131daa0d9146298321334c98fdc28ed409db` |
-| macOS (Universal)      | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/darwin/universal/Cursor-darwin-universal.zip)             | 397.9 MB | `3e2b58aa5752a79980612d52e206d3c796ea267c79eb05f7d6d8f65743a83785` |
-| macOS (Apple Silicon)  | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/darwin/arm64/Cursor-darwin-arm64.zip)                     | 242.0 MB | `62b59c23a07bbc174355724cd2e41623d2632061127b3a1d5a22a9842cb45312` |
-| macOS (Intel)          | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/darwin/x64/Cursor-darwin-x64.zip)                         | 259.3 MB | `220ef1d16e709095ddf243cca5745abd6b336197b2d3fb45aa0b8722375dfa1e` |
-| Linux x64 (AppImage)   | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/linux/x64/Cursor-3.36.17-x86_64.AppImage.zsync)           | 446.0 KB | `968773ab3a94c678770ee27fb70d0dfe930d01d7354a4af32ac4c79d78410757` |
-| Linux ARM64 (AppImage) | [Download](https://downloads.cursor.com/production/5c09263f429eb7cf507fe340eafd085d06af34b3/linux/arm64/Cursor-3.36.17-aarch64.AppImage.zsync)        | 405.9 KB | `aeb5e193abf7b469fe8bf5c6cd74cfffe46bde0570fc81f89c38eec6ae7f4d5b` |
+| Windows x64 (User)     | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/x64/user-setup/CursorUserSetup-x64-3.36.19.exe)     | 174.2 MB | `a9d30193eb430d3596629dbb3851ddaea79f8450fffe1096905bd901f080195f` |
+| Windows x64 (System)   | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/x64/system-setup/CursorSetup-x64-3.36.19.exe)       | 174.2 MB | `3ccd5b9ff1743f13fd269c5d447627eb0b3da79aad92716a529ad3e64ac00a73` |
+| Windows ARM64 (User)   | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/arm64/user-setup/CursorUserSetup-arm64-3.36.19.exe) | 165.3 MB | `f74d84e81f5266ef40d0876e9d4428bed8b91af6b5a7f20be1a5a918db3e2e4b` |
+| Windows ARM64 (System) | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/arm64/system-setup/CursorSetup-arm64-3.36.19.exe)   | 165.3 MB | `58c5d7e5e72489b8363c8e3083878bf27a23ec78a2b5993b07ebde5991a67d0c` |
+| macOS (Universal)      | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/darwin/universal/Cursor-darwin-universal.zip)             | 397.9 MB | `bf7d0701d7d89cc16ab0a8a552202082ed895bde28200d6f7a76fdeda7541c84` |
+| macOS (Apple Silicon)  | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/darwin/arm64/Cursor-darwin-arm64.zip)                     | 242.0 MB | `0c2ab347031a22960bd9e554c65d6f00fd391b74c9054484c62e55cde474f316` |
+| macOS (Intel)          | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/darwin/x64/Cursor-darwin-x64.zip)                         | 259.3 MB | `c2f1e6d7840f382d1402dcfed2c58f50576dd7f9d86cfcaa610e8e75619fcfb1` |
+| Linux x64 (AppImage)   | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/linux/x64/Cursor-3.36.19-x86_64.AppImage.zsync)           | 445.9 KB | `8b73f03982953fa015c9448818be5a09b6b3d346afcbadc8d2a58543c366860f` |
+| Linux ARM64 (AppImage) | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/linux/arm64/Cursor-3.36.19-aarch64.AppImage.zsync)        | 405.9 KB | `397ae7350bad6bcc92a33757a9e459e390b924a88dfc364f33763e0d1a388946` |
 
 ## Security & integrity
 
@@ -45,6 +45,20 @@ A simple, automatically updated site providing the latest download links for the
 <summary style="font-size:1.35em; padding:0.5em 0;"><strong>All versions</strong></summary>
 
 <div style="font-size:1.13em; line-height:1.7;">
+
+#### v3.36.19 — 2026-12-29
+
+| Platform               | Link                                                                                                                                                  | Size     | SHA256                                                             |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------------------------------------------------------------------ |
+| Windows x64 (User)     | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/x64/user-setup/CursorUserSetup-x64-3.36.19.exe)     | 174.2 MB | `a9d30193eb430d3596629dbb3851ddaea79f8450fffe1096905bd901f080195f` |
+| Windows x64 (System)   | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/x64/system-setup/CursorSetup-x64-3.36.19.exe)       | 174.2 MB | `3ccd5b9ff1743f13fd269c5d447627eb0b3da79aad92716a529ad3e64ac00a73` |
+| Windows ARM64 (User)   | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/arm64/user-setup/CursorUserSetup-arm64-3.36.19.exe) | 165.3 MB | `f74d84e81f5266ef40d0876e9d4428bed8b91af6b5a7f20be1a5a918db3e2e4b` |
+| Windows ARM64 (System) | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/win32/arm64/system-setup/CursorSetup-arm64-3.36.19.exe)   | 165.3 MB | `58c5d7e5e72489b8363c8e3083878bf27a23ec78a2b5993b07ebde5991a67d0c` |
+| macOS (Universal)      | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/darwin/universal/Cursor-darwin-universal.zip)             | 397.9 MB | `bf7d0701d7d89cc16ab0a8a552202082ed895bde28200d6f7a76fdeda7541c84` |
+| macOS (Apple Silicon)  | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/darwin/arm64/Cursor-darwin-arm64.zip)                     | 242.0 MB | `0c2ab347031a22960bd9e554c65d6f00fd391b74c9054484c62e55cde474f316` |
+| macOS (Intel)          | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/darwin/x64/Cursor-darwin-x64.zip)                         | 259.3 MB | `c2f1e6d7840f382d1402dcfed2c58f50576dd7f9d86cfcaa610e8e75619fcfb1` |
+| Linux x64 (AppImage)   | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/linux/x64/Cursor-3.36.19-x86_64.AppImage.zsync)           | 445.9 KB | `8b73f03982953fa015c9448818be5a09b6b3d346afcbadc8d2a58543c366860f` |
+| Linux ARM64 (AppImage) | [Download](https://downloads.cursor.com/production/f95ea8356c851019b59cc1c68184dccdb45b10a9/linux/arm64/Cursor-3.36.19-aarch64.AppImage.zsync)        | 405.9 KB | `397ae7350bad6bcc92a33757a9e459e390b924a88dfc364f33763e0d1a388946` |
 
 #### v3.36.17 — 2026-12-28
 
