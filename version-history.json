@@ -1,6 +1,59 @@
 {
   "versions": [
     {
+      "version": "3.37.9",
+      "date": "2026-12-30",
+      "platforms": {
+        "win32-x64-user": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/win32/x64/user-setup/CursorUserSetup-x64-3.37.9.exe",
+        "win32-arm64-user": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/win32/arm64/user-setup/CursorUserSetup-arm64-3.37.9.exe",
+        "win32-x64-system": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/win32/x64/system-setup/CursorSetup-x64-3.37.9.exe",
+        "win32-arm64-system": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/win32/arm64/system-setup/CursorSetup-arm64-3.37.9.exe",
+        "darwin-universal": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/darwin/universal/Cursor-darwin-universal.zip",
+        "darwin-x64": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/darwin/x64/Cursor-darwin-x64.zip",
+        "darwin-arm64": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/darwin/arm64/Cursor-darwin-arm64.zip",
+        "linux-x64": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/linux/x64/Cursor-3.37.9-x86_64.AppImage.zsync",
+        "linux-arm64": "https://downloads.cursor.com/production/7dd8d6c50e5b31703f6680c0f888041fe403ee92/linux/arm64/Cursor-3.37.9-aarch64.AppImage.zsync"
+      },
+      "platformDetails": {
+        "win32-x64-user": {
+          "sizeBytes": 188242776,
+          "sha256": "15373d4eaefd60bf434a2f8f7596de2ddf513ebb4c96081c9e0c7a7f3b102d3d"
+        },
+        "win32-arm64-user": {
+          "sizeBytes": 178854320,
+          "sha256": "9aa42f03e4b4149cc1002e96186ada163d2f56fb33ca707b6e3c7e1d5224321a"
+        },
+        "win32-x64-system": {
+          "sizeBytes": 188242112,
+          "sha256": "9492ee2e4d6eaec4fc1a028f50b2f32f2cc1571b6e5647db8f26e0af1860dd37"
+        },
+        "win32-arm64-system": {
+          "sizeBytes": 178854528,
+          "sha256": "30162b6592230802c5cf99e681832f79cc55dccc6cdc3997e502aa11fd430242"
+        },
+        "darwin-universal": {
+          "sizeBytes": 431069908,
+          "sha256": "ad3b3aac0b07abc53af63389750df1fcc6d4a62a051298db57a35d70f689f832"
+        },
+        "darwin-x64": {
+          "sizeBytes": 285738165,
+          "sha256": "a5a52b92941737e2a00eae311dff6ae8213fc2505e8f25a1c0410bebdf208025"
+        },
+        "darwin-arm64": {
+          "sizeBytes": 267520452,
+          "sha256": "b0c603e23e35f100930cfe51faa84b0b0f6f3d69e8e2cf8b63b02de2abdcc0cb"
+        },
+        "linux-x64": {
+          "sizeBytes": 474753,
+          "sha256": "cfa08d086af0a9c36511ce3c78d71cff01db3b1c0faaed9a4cb286946adf2d8c"
+        },
+        "linux-arm64": {
+          "sizeBytes": 416748,
+          "sha256": "c91fd5431a05598b5ec309bdd5029a11082d2eaaae920c842ae16f471fa018f5"
+        }
+      }
+    },
+    {
       "version": "3.37.7",
       "date": "2026-12-30",
       "platforms": {
